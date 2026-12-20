@@ -1,13 +1,13 @@
 # syntax=docker/dockerfile:1
 
-FROM node:26-alpine AS builder
+FROM node:26.15.1-alpine AS builder
 WORKDIR /app
 
 RUN apk add --no-cache libc6-compat
 RUN rm -f /usr/local/bin/yarn /usr/local/bin/yarnpkg && \
     npm install -g corepack@latest && \
     corepack enable && \
-    corepack prepare yarn@4.17.1 --activate
+    corepack prepare yarn@4.19.0 --activate
 
 ENV YARN_NODE_LINKER=node-modules
 ENV YARN_ENABLE_SCRIPTS=1
@@ -31,7 +31,7 @@ RUN ./node_modules/.bin/next build \
  || ../node_modules/.bin/next build \
  || npx --no-install next build
 
-FROM node:26-alpine AS runner
+FROM node:26.15.1-alpine AS runner
 WORKDIR /app
 
 ENV NODE_ENV=production

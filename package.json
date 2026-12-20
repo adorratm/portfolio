@@ -2,7 +2,7 @@
   "name": "portfolio",
   "version": "0.1.0",
   "private": true,
-  "packageManager": "yarn@4.17.1",
+  "packageManager": "yarn@4.19.0",
   "workspaces": [
     "admin",
     "backend",
@@ -23,7 +23,7 @@
     "start:admin": "yarn workspace admin start"
   },
   "resolutions": {
-    "tar": "^7.5.21",
+    "tar": "^8.1.10",
     "brace-expansion@npm:^1.1.7": "1.1.21",
     "brace-expansion@npm:^1.1.0": "1.1.21",
     "brace-expansion@npm:^2.0.2": "2.1.7",
@@ -34,7 +34,7 @@
     "brace-expansion": "5.0.12",
     "body-parser": "2.4.0",
     "deepmerge": "4.1.2",
-    "engine.io": "6.6.11",
+    "engine.io": "6.6.13",
     "fast-uri": "3.1.9",
     "js-yaml@npm:^3.13.1": "4.3.2",
     "js-yaml@npm:^4.1.0": "4.3.2",
@@ -50,10 +50,12 @@
     "nanoid": "^3.3.18",
     "glob@npm:^10.4.1": "13.0.6",
     "glob@npm:10.5.0": "13.0.6",
-    "zod": "4.6.7"
+    "zod": "4.6.7",
+    "ws": "^8.23.4",
+    "cross-spawn": "^7.1.2"
   },
   "volta": {
-    "node": "26.13.0",
-    "yarn": "4.18.1"
+    "node": "26.15.1",
+    "yarn": "4.19.0"
   }
 }
